@@ -1,0 +1,56 @@
+[
+  {
+    "id": "figma",
+    "task": "绘制闭合矢量图",
+    "acceptance": "可编辑路径；闭合；填充正确",
+    "mode": "gui",
+    "timeout_minutes": 15,
+    "repeat": 3,
+    "label": "Figma"
+  },
+  {
+    "id": "photoshop",
+    "task": "产品抠图及蒙版",
+    "acceptance": "PSD可编辑；原图保留；蒙版正确",
+    "mode": "gui",
+    "timeout_minutes": 15,
+    "repeat": 3,
+    "label": "PS"
+  },
+  {
+    "id": "premiere",
+    "task": "移除音轨",
+    "acceptance": "PR 工程可打开；画面与时长正确；MP4 不包含音频流（仅静音不通过）",
+    "mode": "gui",
+    "timeout_minutes": 15,
+    "repeat": 3,
+    "label": "PR"
+  },
+  {
+    "id": "excel",
+    "task": "数据透视表",
+    "acceptance": "总计对账；可刷新",
+    "mode": "gui",
+    "timeout_minutes": 15,
+    "repeat": 3,
+    "label": "Excel"
+  },
+  {
+    "id": "seo",
+    "task": "抓取测试站H1",
+    "acceptance": "CSV完整；抽样核对",
+    "mode": "gui",
+    "timeout_minutes": 15,
+    "repeat": 3,
+    "label": "Screaming Frog"
+  },
+  {
+    "id": "wordpress",
+    "task": "测试站安装插件",
+    "acceptance": "功能正常；无生产修改",
+    "mode": "gui",
+    "timeout_minutes": 15,
+    "repeat": 3,
+    "label": "WordPress"
+  }
+]
